@@ -14,54 +14,54 @@
 
 # 🚗 INDEX
 
-### 💠 **[1. Naming rules](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-1-naming-rules-1)**
+### 💠 **[1. Naming rules](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-1-naming-rules-1)**
 
-- [1-1. Pascal Case 네이밍 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-1-1-pascal-case-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EA%B7%9C%EC%B9%99---must-)
-- [1-2. camelCase 네이밍 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-1-2-camelcase-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EA%B7%9C%EC%B9%99---must-)
-- [1-3. SCREAMING_SNAKE_CASE 네이밍 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-1-3-screaming_snake_case-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EA%B7%9C%EC%B9%99---must-)
-- [1-4. 줄임말 단어 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-1-4-%EC%A4%84%EC%9E%84%EB%A7%90-%EB%8B%A8%EC%96%B4-%EA%B7%9C%EC%B9%99---must-)
-- [1-5. 합성 단어 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-1-5-%ED%95%A9%EC%84%B1-%EB%8B%A8%EC%96%B4-%EA%B7%9C%EC%B9%99---must-)
-- [1-6. 특수 단어 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-1-6-%ED%8A%B9%EC%88%98-%EB%8B%A8%EC%96%B4-%EA%B7%9C%EC%B9%99---should-)
-- [1-7. 인터페이스 네이밍 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-1-7-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EA%B7%9C%EC%B9%99---must-)
-- [1-8. 클래스 네이밍 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-1-8-%ED%81%B4%EB%9E%98%EC%8A%A4-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EA%B7%9C%EC%B9%99---must-)
-- [1-9. 메서드 네이밍 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-1-9-%EB%A9%94%EC%84%9C%EB%93%9C-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EA%B7%9C%EC%B9%99---must-)
-- [1-10. 변수 네이밍 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-1-10-%EB%B3%80%EC%88%98-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EA%B7%9C%EC%B9%99---must-)
+- [1-1. Pascal Case 네이밍 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-1-1-pascal-case-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EA%B7%9C%EC%B9%99---must-)
+- [1-2. camelCase 네이밍 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-1-2-camelcase-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EA%B7%9C%EC%B9%99---must-)
+- [1-3. SCREAMING_SNAKE_CASE 네이밍 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-1-3-screaming_snake_case-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EA%B7%9C%EC%B9%99---must-)
+- [1-4. 줄임말 단어 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-1-4-%EC%A4%84%EC%9E%84%EB%A7%90-%EB%8B%A8%EC%96%B4-%EA%B7%9C%EC%B9%99---must-)
+- [1-5. 합성 단어 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-1-5-%ED%95%A9%EC%84%B1-%EB%8B%A8%EC%96%B4-%EA%B7%9C%EC%B9%99---must-)
+- [1-6. 특수 단어 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-1-6-%ED%8A%B9%EC%88%98-%EB%8B%A8%EC%96%B4-%EA%B7%9C%EC%B9%99---should-)
+- [1-7. 인터페이스 네이밍 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-1-7-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EA%B7%9C%EC%B9%99---must-)
+- [1-8. 클래스 네이밍 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-1-8-%ED%81%B4%EB%9E%98%EC%8A%A4-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EA%B7%9C%EC%B9%99---must-)
+- [1-9. 메서드 네이밍 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-1-9-%EB%A9%94%EC%84%9C%EB%93%9C-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EA%B7%9C%EC%B9%99---must-)
+- [1-10. 변수 네이밍 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-1-10-%EB%B3%80%EC%88%98-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EA%B7%9C%EC%B9%99---must-)
 
-### 💠 [2. File & Directory Rules](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-2-file--directory-rules-1)
+### 💠 [2. File & Directory Rules](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-2-file--directory-rules-1)
 
-- [2-1. 파일 및 디렉토리 네이밍 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-2-1-%ED%8C%8C%EC%9D%BC-%EB%B0%8F-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EA%B7%9C%EC%B9%99---must-)
-- [2-2. 동일 이름 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-2-2-%EB%8F%99%EC%9D%BC-%EC%9D%B4%EB%A6%84-%EA%B7%9C%EC%B9%99---should-)
-- [2-3. 단일 파일, 단일 클래스 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-2-3-%EB%8B%A8%EC%9D%BC-%ED%8C%8C%EC%9D%BC-%EB%8B%A8%EC%9D%BC-%ED%81%B4%EB%9E%98%EC%8A%A4-%EA%B7%9C%EC%B9%99---should-)
+- [2-1. 파일 및 디렉토리 네이밍 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-2-1-%ED%8C%8C%EC%9D%BC-%EB%B0%8F-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EA%B7%9C%EC%B9%99---must-)
+- [2-2. 동일 이름 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-2-2-%EB%8F%99%EC%9D%BC-%EC%9D%B4%EB%A6%84-%EA%B7%9C%EC%B9%99---should-)
+- [2-3. 단일 파일, 단일 클래스 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-2-3-%EB%8B%A8%EC%9D%BC-%ED%8C%8C%EC%9D%BC-%EB%8B%A8%EC%9D%BC-%ED%81%B4%EB%9E%98%EC%8A%A4-%EA%B7%9C%EC%B9%99---should-)
 
-### 💠 [3. Organization Rules](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-3-organization-rule)
+### 💠 [3. Organization Rules](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-3-organization-rule)
 
-- [3-1. 예약어 순서 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-3-1-%EC%98%88%EC%95%BD%EC%96%B4-%EC%88%9C%EC%84%9C-%EA%B7%9C%EC%B9%99---must-)
-- [2-2. using 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-3-2-using-%EA%B7%9C%EC%B9%99---must-)
-- [2-3. 클래스 내부 배치 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-3-3-%ED%81%B4%EB%9E%98%EC%8A%A4-%EB%82%B4%EB%B6%80-%EB%B0%B0%EC%B9%98-%EA%B7%9C%EC%B9%99---must-)
+- [3-1. 예약어 순서 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-3-1-%EC%98%88%EC%95%BD%EC%96%B4-%EC%88%9C%EC%84%9C-%EA%B7%9C%EC%B9%99---must-)
+- [2-2. using 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-3-2-using-%EA%B7%9C%EC%B9%99---must-)
+- [2-3. 클래스 내부 배치 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-3-3-%ED%81%B4%EB%9E%98%EC%8A%A4-%EB%82%B4%EB%B6%80-%EB%B0%B0%EC%B9%98-%EA%B7%9C%EC%B9%99---must-)
 
-### 💠 [4. Whitespace Rules](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-4-whitespace-rule)
+### 💠 [4. Whitespace Rules](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-4-whitespace-rule)
 
-- [4-1. 인덴트 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-4-1-%EC%9D%B8%EB%8D%B4%ED%8A%B8-%EA%B7%9C%EC%B9%99---must-)
-- [4-2. 최대 문자 길이 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-4-2-%EC%B5%9C%EB%8C%80-%EB%AC%B8%EC%9E%90-%EA%B8%B8%EC%9D%B4-%EA%B7%9C%EC%B9%99---must-)
-- [4-3. 중괄호 줄바꿈 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-4-3-%EC%A4%91%EA%B4%84%ED%98%B8-%EC%A4%84%EB%B0%94%EA%BF%88-%EA%B7%9C%EC%B9%99---must-)
-- [4-4. 한줄이어도 중괄호 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-4-4-%ED%95%9C-%EC%A4%84%EC%9D%B4%EC%96%B4%EB%8F%84-%EC%A4%91%EA%B4%84%ED%98%B8-%EA%B7%9C%EC%B9%99---should-)
+- [4-1. 인덴트 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-4-1-%EC%9D%B8%EB%8D%B4%ED%8A%B8-%EA%B7%9C%EC%B9%99---must-)
+- [4-2. 최대 문자 길이 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-4-2-%EC%B5%9C%EB%8C%80-%EB%AC%B8%EC%9E%90-%EA%B8%B8%EC%9D%B4-%EA%B7%9C%EC%B9%99---must-)
+- [4-3. 중괄호 줄바꿈 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-4-3-%EC%A4%91%EA%B4%84%ED%98%B8-%EC%A4%84%EB%B0%94%EA%BF%88-%EA%B7%9C%EC%B9%99---must-)
+- [4-4. 한줄이어도 중괄호 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-4-4-%ED%95%9C-%EC%A4%84%EC%9D%B4%EC%96%B4%EB%8F%84-%EC%A4%91%EA%B4%84%ED%98%B8-%EA%B7%9C%EC%B9%99---should-)
 
-### 💠 [5. Annotation Rule](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-5-annotation-rule-1)
+### 💠 [5. Annotation Rule](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-5-annotation-rule-1)
 
-- [5-1. 주석 의무 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-5-1-%EC%A3%BC%EC%84%9D-%EC%9D%98%EB%AC%B4-%EA%B7%9C%EC%B9%99---should-)
-- [5-2. 클래스 주석 추가 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-5-2-%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%A3%BC%EC%84%9D-%EC%B6%94%EA%B0%80-%EA%B7%9C%EC%B9%99---must-)
-- [5-3. 변수 주석 및 메서드 주석 추가 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-5-3-%EB%B3%80%EC%88%98-%EC%A3%BC%EC%84%9D-%EB%B0%8F-%EB%A9%94%EC%84%9C%EB%93%9C-%EC%A3%BC%EC%84%9D-%EC%B6%94%EA%B0%80-%EA%B7%9C%EC%B9%99---should-)
+- [5-1. 주석 의무 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-5-1-%EC%A3%BC%EC%84%9D-%EC%9D%98%EB%AC%B4-%EA%B7%9C%EC%B9%99---should-)
+- [5-2. 클래스 주석 추가 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-5-2-%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%A3%BC%EC%84%9D-%EC%B6%94%EA%B0%80-%EA%B7%9C%EC%B9%99---must-)
+- [5-3. 변수 주석 및 메서드 주석 추가 규칙](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-5-3-%EB%B3%80%EC%88%98-%EC%A3%BC%EC%84%9D-%EB%B0%8F-%EB%A9%94%EC%84%9C%EB%93%9C-%EC%A3%BC%EC%84%9D-%EC%B6%94%EA%B0%80-%EA%B7%9C%EC%B9%99---should-)
 
-### 💠 [6. Extra Rule](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-6-extra-rule-1)
+### 💠 [6. Extra Rule](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-6-extra-rule-1)
 
-- [6-1. bool 변수를 사용할 때는, `==` 을 생략하지 않습니다.](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-6-1-bool-%EB%B3%80%EC%88%98%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%A0-%EB%95%8C%EB%8A%94--%EC%9D%84-%EC%83%9D%EB%9E%B5%ED%95%98%EC%A7%80-%EC%95%8A%EC%8A%B5%EB%8B%88%EB%8B%A4---should-)
-- [6-2. if-else 구문에서, 예외처리부터 적도록 합니다.](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-6-2-if-else-%EA%B5%AC%EB%AC%B8%EC%97%90%EC%84%9C-%EC%98%88%EC%99%B8%EC%B2%98%EB%A6%AC%EB%B6%80%ED%84%B0-%EC%A0%81%EB%8F%84%EB%A1%9D-%ED%95%A9%EB%8B%88%EB%8B%A4---must-)
-- [6-3. 간단해진 객체 초기화 방식을 사용합니다.](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-6-3-%EA%B0%84%EB%8B%A8%ED%95%B4%EC%A7%84-%EA%B0%9D%EC%B2%B4-%EC%B4%88%EA%B8%B0%ED%99%94-%EB%B0%A9%EC%8B%9D%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%A9%EB%8B%88%EB%8B%A4---must-)
-- [6-4. 간단한 대리자 호출 방식을 사용합니다.](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-6-4-%EA%B0%84%EB%8B%A8%ED%95%9C-%EB%8C%80%EB%A6%AC%EC%9E%90-%ED%98%B8%EC%B6%9C-%EB%B0%A9%EC%8B%9D%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%A9%EB%8B%88%EB%8B%A4---must-)
-- [6-5. `var` 키워드를 적절하게 사용합니다.](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-6-5-var-%ED%82%A4%EC%9B%8C%EB%93%9C%EB%A5%BC-%EC%A0%81%EC%A0%88%ED%95%98%EA%B2%8C-%EC%82%AC%EC%9A%A9%ED%95%A9%EB%8B%88%EB%8B%A4---should-)
-- [6-6. 함수 파라미터의 의미가 명확히 전달되도록 해야 합니다.](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-6-6-%ED%95%A8%EC%88%98-%ED%8C%8C%EB%9D%BC%EB%AF%B8%ED%84%B0%EC%9D%98-%EC%9D%98%EB%AF%B8%EA%B0%80-%EB%AA%85%ED%99%95%ED%9E%88-%EC%A0%84%EB%8B%AC%EB%90%98%EB%8F%84%EB%A1%9D-%ED%95%B4%EC%95%BC-%ED%95%A9%EB%8B%88%EB%8B%A4---should-)
-- [6-7. 메서드 / 생성자 / 연산자가 한 줄일 경우, 식 본문을 사용합니다.](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-6-7-%EB%A9%94%EC%84%9C%EB%93%9C--%EC%83%9D%EC%84%B1%EC%9E%90--%EC%97%B0%EC%82%B0%EC%9E%90%EA%B0%80-%ED%95%9C-%EC%A4%84%EC%9D%BC-%EA%B2%BD%EC%9A%B0-%EC%8B%9D-%EB%B3%B8%EB%AC%B8%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%A9%EB%8B%88%EB%8B%A4---should-)
-- [6-8. 속성 / 접근자 / 람다식에 식 본문을 사용합니다.](https://github.com/KimYC1223/LintWizardForUnity/wiki/Unity-Lint-wizard-%EC%BB%A8%EB%B2%A4%EC%85%98#-6-8-%EC%86%8D%EC%84%B1--%EC%A0%91%EA%B7%BC%EC%9E%90--%EB%9E%8C%EB%8B%A4%EC%8B%9D%EC%97%90-%EC%8B%9D-%EB%B3%B8%EB%AC%B8%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%A9%EB%8B%88%EB%8B%A4---should-)
+- [6-1. bool 변수를 사용할 때는, `==` 을 생략하지 않습니다.](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-6-1-bool-%EB%B3%80%EC%88%98%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%A0-%EB%95%8C%EB%8A%94--%EC%9D%84-%EC%83%9D%EB%9E%B5%ED%95%98%EC%A7%80-%EC%95%8A%EC%8A%B5%EB%8B%88%EB%8B%A4---should-)
+- [6-2. if-else 구문에서, 예외처리부터 적도록 합니다.](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-6-2-if-else-%EA%B5%AC%EB%AC%B8%EC%97%90%EC%84%9C-%EC%98%88%EC%99%B8%EC%B2%98%EB%A6%AC%EB%B6%80%ED%84%B0-%EC%A0%81%EB%8F%84%EB%A1%9D-%ED%95%A9%EB%8B%88%EB%8B%A4---must-)
+- [6-3. 간단해진 객체 초기화 방식을 사용합니다.](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-6-3-%EA%B0%84%EB%8B%A8%ED%95%B4%EC%A7%84-%EA%B0%9D%EC%B2%B4-%EC%B4%88%EA%B8%B0%ED%99%94-%EB%B0%A9%EC%8B%9D%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%A9%EB%8B%88%EB%8B%A4---must-)
+- [6-4. 간단한 대리자 호출 방식을 사용합니다.](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-6-4-%EA%B0%84%EB%8B%A8%ED%95%9C-%EB%8C%80%EB%A6%AC%EC%9E%90-%ED%98%B8%EC%B6%9C-%EB%B0%A9%EC%8B%9D%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%A9%EB%8B%88%EB%8B%A4---must-)
+- [6-5. `var` 키워드를 적절하게 사용합니다.](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-6-5-var-%ED%82%A4%EC%9B%8C%EB%93%9C%EB%A5%BC-%EC%A0%81%EC%A0%88%ED%95%98%EA%B2%8C-%EC%82%AC%EC%9A%A9%ED%95%A9%EB%8B%88%EB%8B%A4---should-)
+- [6-6. 함수 파라미터의 의미가 명확히 전달되도록 해야 합니다.](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-6-6-%ED%95%A8%EC%88%98-%ED%8C%8C%EB%9D%BC%EB%AF%B8%ED%84%B0%EC%9D%98-%EC%9D%98%EB%AF%B8%EA%B0%80-%EB%AA%85%ED%99%95%ED%9E%88-%EC%A0%84%EB%8B%AC%EB%90%98%EB%8F%84%EB%A1%9D-%ED%95%B4%EC%95%BC-%ED%95%A9%EB%8B%88%EB%8B%A4---should-)
+- [6-7. 메서드 / 생성자 / 연산자가 한 줄일 경우, 식 본문을 사용합니다.](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-6-7-%EB%A9%94%EC%84%9C%EB%93%9C--%EC%83%9D%EC%84%B1%EC%9E%90--%EC%97%B0%EC%82%B0%EC%9E%90%EA%B0%80-%ED%95%9C-%EC%A4%84%EC%9D%BC-%EA%B2%BD%EC%9A%B0-%EC%8B%9D-%EB%B3%B8%EB%AC%B8%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%A9%EB%8B%88%EB%8B%A4---should-)
+- [6-8. 속성 / 접근자 / 람다식에 식 본문을 사용합니다.](https://github.com/KimYC1223/LintWizardForUnity/wiki/Lint-Wizard-For-Unity-%EC%BB%A8%EB%B2%A4%EC%85%98#-6-8-%EC%86%8D%EC%84%B1--%EC%A0%91%EA%B7%BC%EC%9E%90--%EB%9E%8C%EB%8B%A4%EC%8B%9D%EC%97%90-%EC%8B%9D-%EB%B3%B8%EB%AC%B8%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%A9%EB%8B%88%EB%8B%A4---should-)
 
 <br><br>
 

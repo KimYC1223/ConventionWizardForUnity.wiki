@@ -163,10 +163,100 @@ Unity 프로젝트를 기준으로, **sln 파일이 있는 위치를 설정하�
 일단, 스니펫 파일을 가져와야합니다. 다음 2가지 경우가 있습니다.
 
 - `FNS Client Team Lint Wizard`를 통해 처음 스니펫을 적용하는 경우
+
+    - **7-1-1** 항목으로 이동하세요
+
 - `FNS Client Team Lint Wizard`를 통해 처음 스니펫을 적용한 경험이 있는 경우
+
+    - **7-1-2** 항목으로 이동하세요
 
 <br>
 
 #### 💠 7-1-1. 처음 스니펫을 적용하는 경우
 
-(작성중)
+일단, 스니펫 파일을 저장할 폴더를 만들어 줍니다.
+
+![image](https://github.com/KimYC1223/ConventionWizardForUnity/assets/40852277/0a0a89eb-3c9e-4c15-9e0b-dca43550632c)
+
+본 가이드에서는 `C:\Snippets\CS` 로 하겠습니다.
+
+![image](https://github.com/KimYC1223/ConventionWizardForUnity/assets/40852277/b9897ba4-9703-4d70-a80e-b0edca4e6bf1)
+
+`찾기`를 눌러 만들어준 폴더를 가르킵니다. 그 후, `C# 코드 스니펫 다운로드 및 업데이트` 버튼을 눌러줍니다.
+
+![image](https://github.com/KimYC1223/ConventionWizardForUnity/assets/40852277/ab0e3069-354b-4da8-b8fa-972ec9331475)
+
+새로운 스니펫들이 생성되었습니다. **7-1-3** 항목으로 이동하세요.
+
+<br>
+
+#### 💠 7-1-2. 예전에 한 번 스니펫을 적용한 경험이 있는 경우
+
+예전에 지정했던 스니펫 파일이 저장된 위치를 찾습니다.
+
+![image](https://github.com/KimYC1223/ConventionWizardForUnity/assets/40852277/37132086-95f0-44df-ac23-c60673bdebd3)
+
+본 가이드에서는 `C:\Snippets\CS` 로 하겠습니다.
+
+![image](https://github.com/KimYC1223/ConventionWizardForUnity/assets/40852277/c5907a03-547e-488f-96cc-aebc671ed7e1)
+
+`찾기`를 눌러 만들어준 폴더를 가르킵니다. 그 후, `C# 코드 스니펫 다운로드 및 업데이트` 버튼을 눌러줍니다.
+
+![image](https://github.com/KimYC1223/ConventionWizardForUnity/assets/40852277/10a0623c-036d-4ab4-b25f-f1ffcf4804bd)
+
+스니펫들이 업데이트 되었습니다.  **7-1-3** 항목으로 이동하세요.
+
+<br>
+
+#### 💠 7-1-3. IDE에 적용하기
+
+![image](https://github.com/KimYC1223/ConventionWizardForUnity/assets/40852277/50a9943d-c55a-4774-a3fe-4a52597998f5)
+
+Visual Studio를 실행하고, `도구` > `코드 조각 관리자 (T)...` 를 선택합니다.
+
+![image](https://github.com/KimYC1223/ConventionWizardForUnity/assets/40852277/d503e282-65be-4815-afa4-64b25a48f031)
+
+그 후, 언어를 `CSharp`로 맞춰준 후, `추가(A)...` 를 눌러, **7-1-1** 또는 **7-1-2** 항목에서 지정했던 폴더를 선택합니다.
+
+![image](https://github.com/KimYC1223/ConventionWizardForUnity/assets/40852277/ca677a6f-0c10-4dca-80a3-87ca0bf49ef4)
+
+그럼 이제 IDE에서 스니펫을 사용할 수 있게 되었습니다.
+
+사용하기 전, **IDE를 한번 종료 후 다시 실행해 주세요**
+
+<br>
+
+#### 💠 7-1-4. IDE에서 사용하기
+
+IDE에서, C# 파일을 수정할때, `#cw` 라고 입력합니다. *(CW : Convention Wizard)*
+
+![image](https://github.com/KimYC1223/ConventionWizardForUnity/assets/40852277/333ec86d-083c-4346-971c-6e222345549a)
+
+그럼 자동완성으로 추가한 코드 스니펫이 생긴것을 볼 수 있습니다.
+
+`Tab`키를 눌러 원하는 스니펫을 코드 본문에 추가합니다.
+
+![image](https://github.com/KimYC1223/ConventionWizardForUnity/assets/40852277/fc30b047-2654-4386-bfff-67d29a564c77)
+
+추가 된 후, 하이라이트 된 부분을 수정해 사용하면 됩니다.
+
+하이라이트 포커스를 다음으로 넘길 때에도 마찬가지로 `Tab` 키를 눌러 이동하면 됩니다.
+
+<br>
+
+---
+
+## 🔶 8. 문의 사항 및 건의 사항
+
+피드백은 언제나 환영입니다. 
+
+추가 질문사항은 다음 메일로 말씀해주세요!
+
+* [kau_esc@naver.com](mailto:kau_esc@naver.com)
+* [kimyc1223@gmail.com](mailto:kimyc1223@gmail.com)
+* [kim.youngchan@kakao.com](mailto:kim.youngchan@kakao.com)
+
+감사합니다.
+
+
+
